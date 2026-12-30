@@ -244,12 +244,15 @@ bottom; add 4% of its shown height above it. <strong>LogoGrid</strong>
 draws the grid.</li>
 <li>Never show it narrower than 144px on screen or 1.5in in print; the
 tagline stops reading below that.</li>
-<li>In layouts, ads, social posts and print pieces the name is set in
-type, not shown as the logo image: "Apex" in <code>display</code>,
-uppercase, in <code>ink</code> (<code>apx-wordmark</code>), with "Shop
-Management Solutions" in the footer or beside it. Keep the logo file for
-places that show the mark on its own. Do not cut the A out of the
-file.</li>
+<li>Every print piece carries the logo file once: documents, ads,
+postcards and the business card. On the sheets and card use
+<code>apx-print-logo</code> (1.5in wide on documents, 2in on the
+full-page ad, 2.3in on the card). Do not repeat "Shop Management
+Solutions" right beside it; the logo already says it.</li>
+<li>In page layouts, app screens, online ads and social posts the name
+is set in type: "Apex" in <code>display</code>, uppercase, in
+<code>ink</code> (<code>apx-wordmark</code>). Do not cut the A out of
+the file.</li>
 </ul>
 <h2 id="curves">Curves</h2>
 <ul>
@@ -262,7 +265,9 @@ never cut from the logo file.</li>
 edge: top right on light grounds, flipped at bottom left on
 <code>apex-carbon</code>. One per layout, 30% to 75% of its width.</li>
 <li>Keep text, photos and the logo off the lines, and never set it
-beside the logo. Never on a photo or on <code>accent</code> yellow.</li>
+beside the logo. Where a print piece has both, the ring stays in the top
+right and the logo sits at the bottom, at least 0.5in clear of the
+lines. Never on a photo or on <code>accent</code> yellow.</li>
 <li>Small sizes use the straight three-bar <code>apx-lines</code>
 instead; do not use both in one view except on a cover or specimen
 sheet.</li>
@@ -363,9 +368,9 @@ go to 10px.</li>
 <li>Photos print black and white, run to the paper's edge and never
 carry text. Use full-size originals: the system's 1600px copies are too
 small for a full page.</li>
-<li>"Apex" sits top-left as <code>apx-wordmark</code> (26px
-<code>display</code>), with the document's name and date top-right. The
-full company name goes in the footer.</li>
+<li>The logo sits top-left as <code>apx-print-logo</code> (1.5in wide),
+with the document's name and date top-right. The full company name goes
+in the footer.</li>
 <li>Every figure names its proof or says "est.". A document the owner
 acts on ends with a sign-off row.</li>
 <li>Colors are screen values. There are no CMYK or Pantone matches yet;
