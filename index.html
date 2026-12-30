@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Shop Management Solutions</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Michroma&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0a0a0b;--muted:#565a6b;--line:#d8d9e0;--yellow:#e5cd21;--dim:#b8bac6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:600;line-height:1.3}
+
+.hero{background:#000;color:#fff;position:relative;overflow:hidden;min-height:min(680px,88vh);display:flex;flex-direction:column}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42;filter:grayscale(1)}
+.hero svg{position:absolute;right:max(-120px,calc(50vw - 700px));top:52%;translate:0 -50%;width:clamp(340px,50vw,680px)}
+.hero .wrap{position:relative;width:100%}
+nav{display:flex;align-items:center;gap:8px 28px;padding-block:20px;font-weight:500}
+nav b{font:400 22px/1 Michroma,"Arial Black",sans-serif;text-transform:uppercase;margin-right:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.pitch{margin-block:auto;padding-block:48px 72px}
+.bars{width:56px;margin-bottom:20px}
+.bars i{display:block;height:4px;margin-bottom:3px}
+h1{margin:0;font-size:clamp(42px,6.4vw,68px);line-height:1.08;font-weight:600;max-width:11ch}
+.pitch p{margin:20px 0 32px;font-size:20px;line-height:1.5;max-width:32ch}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.go .btn{min-height:54px;padding-inline:26px;font-size:18px;background:transparent;border-color:#fff}
+.go .btn:hover{background:#fff;color:#0a0a0b}
+.go .btn.main,.go .btn.main:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+
+.band{padding-block:clamp(48px,7vw,88px)}
+h2{margin:0 0 28px;font-size:clamp(30px,4vw,42px);line-height:1.15;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:translate .15s,box-shadow .15s}
+.card:hover{translate:0 -4px;box-shadow:0 12px 28px #0a0a0b26}
+.card img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-bottom:1px solid var(--line)}
+.card div{padding:20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.card strong{font-size:22px;line-height:1.25;font-weight:600}
+.card p{margin:6px 0 18px;color:var(--muted)}
+.card .btn{margin-top:auto}
+.big .card div{padding:26px}
+.big .card strong{font-size:26px}
+.soft{background:#f3f3f6}
+.dark{background:#000;color:#fff}
+.docs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.docs a{border:1px solid #7a7e92;border-radius:8px;padding:20px;transition:background .15s}
+.docs a:hover{background:#1b1c21}
+.docs strong{display:block;font-size:20px;line-height:1.3;font-weight:600}
+.docs span{color:var(--dim)}
+footer{background:#000;color:var(--dim)}
+footer .wrap{border-top:1px solid #33353f;padding-block:24px 40px}
+footer a{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:1000px){.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1000px){.docs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid,.docs{grid-template-columns:minmax(0,1fr)}nav{gap:18px}nav b{font-size:18px}.hero svg{top:30%;right:-225px;opacity:.75}.go .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.docs a{transition:none}.card:hover{translate:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="img/hero.webp" alt="">
+  <svg aria-hidden="true" viewBox="0 0 480 400"><g transform="translate(240 200) rotate(-12) scale(1 0.8)"><path fill="#7a7e92" d="M -205 45.3 A 206 206 0 1 1 187.6 62.5 A 201.8 201.8 0 1 0 -205 45.3 Z"/><path fill="#e5cd21" d="M 79 171.1 A 186 186 0 1 1 -30.2 -175.3 A 182.8 182.8 0 1 0 79 171.1 Z"/><path fill="#e14d45" d="M 79 -178.2 A 196 196 0 1 1 -148.6 118.4 A 191.5 191.5 0 1 0 79 -178.2 Z"/></g></svg>
+  <nav class="wrap" aria-label="Main"><b>Apex</b><a href="#s1">Pages</a><a href="#s2">Design</a></nav>
+  <div class="wrap pitch">
+    <div class="bars" aria-hidden="true"><i style="background:#e14d45"></i><i style="background:#e5cd21"></i><i style="background:#7a7e92"></i></div>
+    <h1>Everything Apex, in one place.</h1>
+    <p>The dashboard, the website and the brand.</p>
+    <div class="go"><a class="btn main" href="dashboard/">Open the dashboard</a><a class="btn" href="website/">Open the website</a><a class="btn" href="#s2">See the design work</a></div>
+  </div>
+</header>
+<main>
+<section class="band" id="s1"><div class="wrap"><h2>Try the working pages</h2><div class="grid big">
+<a class="card" href="dashboard/"><img src="img/dashboard.jpg" alt="" width="960" height="600"><div><strong>Shop Numbers dashboard</strong><p>Drop in a Mitchell 1 export, or try it with sample data, and see where the money goes.</p><span class="btn">Open dashboard</span></div></a>
+<a class="card" href="website/"><img src="img/landing.jpg" alt="" width="960" height="600"><div><strong>Customer website</strong><p>The landing page for shop owners. Contact details and pricing are not final.</p><span class="btn">Open website</span></div></a>
+</div></div></section>
+<section class="band soft" id="s2"><div class="wrap"><h2>See the design work</h2><div class="grid four">
+<a class="card" href="design-system/"><img src="img/design-system.jpg" alt="" width="960" height="600"><div><strong>Design system</strong><p>Logo, colors, type and print pieces.</p><span class="btn">Open design system</span></div></a>
+<a class="card" href="brand-deck/"><img src="img/deck.jpg" alt="" width="960" height="600"><div><strong>Brand deck</strong><p>The brand and launch materials, slide by slide.</p><span class="btn">Open brand deck</span></div></a>
+<a class="card" href="ads/"><img src="img/ads.jpg" alt="" width="960" height="600"><div><strong>Ads and social</strong><p>Posts, online ads, print ads and postcards.</p><span class="btn">Open ads</span></div></a>
+<a class="card" href="mockups/"><img src="img/mockups.jpg" alt="" width="960" height="600"><div><strong>Dashboard mockups</strong><p>Screens of the full product, with sample shops.</p><span class="btn">Open mockups</span></div></a>
+</div></div></section>
+</main>
+<footer><div class="wrap">Apex Shop Management Solutions. Working drafts. Shop names, people and figures are samples.</div></footer>
+</body>
+</html>

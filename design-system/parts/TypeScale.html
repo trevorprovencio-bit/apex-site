@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>TypeScale</title><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<style>
+  html, body { margin: 0; }
+  .sheet { position: relative; width: 960px; box-sizing: border-box; padding: var(--space-12) var(--space-12) var(--space-8); overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--font-sans); }
+  .sheet > .apx-curves { position: absolute; right: -72px; top: -96px; width: 440px; }
+  .head { position: relative; width: 420px; }
+  .head .ey { font-family: var(--font-display); font-size: 10px; line-height: 16px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); }
+  .head h1 { margin: var(--space-2) 0; font-size: 42px; line-height: 48px; font-weight: 600; letter-spacing: -0.01em; }
+  .head p { margin: 0; font-size: 16px; line-height: 26px; color: var(--ink-muted); }
+  .ratio { display: flex; gap: var(--space-8); margin: var(--space-6) 0 var(--space-8); }
+  .ratio div { border-top: 2px solid var(--line-strong); padding-top: var(--space-2); font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+  .ratio b { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 26px; line-height: 32px; color: var(--ink); }
+  .row { display: flex; align-items: baseline; gap: var(--space-6); border-top: 1px solid var(--line); padding: var(--space-2) 0; }
+  .meta { flex: none; width: 196px; display: block; font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+  .meta b { font-family: var(--font-mono); font-weight: 500; font-size: 16px; line-height: 26px; color: var(--ink); }
+  .meta span:first-of-type { font-family: var(--font-mono); }
+  .meta span:first-of-type { margin-left: var(--space-2); }
+  .meta span:last-of-type { display: block; }
+  .sample { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: clip; text-transform: none; }
+  .foot { border-top: 1px solid var(--line); padding-top: var(--space-3); font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+  .foot code { font-family: var(--font-mono); color: var(--ink); }
+</style></head>
+<body>
+<div class="sheet">
+  <svg class="apx-curves" viewBox="0 0 480 400" aria-hidden="true">
+  <g transform="translate(240 200) rotate(-12) scale(1 0.8)">
+    <path class="apx-curves__slate" d="M -205 45.3 A 206 206 0 1 1 187.6 62.5 A 201.8 201.8 0 1 0 -205 45.3 Z"/>
+    <path class="apx-curves__yellow" d="M 79 171.1 A 186 186 0 1 1 -30.2 -175.3 A 182.8 182.8 0 1 0 79 171.1 Z"/>
+    <path class="apx-curves__red" d="M 79 -178.2 A 196 196 0 1 1 -148.6 118.4 A 191.5 191.5 0 1 0 79 -178.2 Z"/>
+  </g>
+</svg>
+  <div class="head">
+    <div class="ey">Type scale</div>
+    <h1>Built on the golden ratio</h1>
+    <p>Every size is the 16px base multiplied or divided by 1.618, with a half step of 1.272 between.</p>
+  </div>
+  <div class="ratio">
+    <div><b>16px</b>Base</div>
+    <div><b>×1.272</b>Half step</div>
+    <div><b>×1.618</b>Whole step</div>
+    <div><b>Barlow</b>Sans, shown below</div>
+    <div><b>Michroma</b>Display, eyebrows</div>
+  </div>
+    <div class="row"><div class="meta"><b>110px</b><span>scale-8 · ×6.85</span><span>Cover name, poster numerals</span></div><div class="sample" style="font-size: 110px; line-height: 114px; ">Thin margins</div></div>
+    <div class="row"><div class="meta"><b>68px</b><span>scale-6 · ×4.24</span><span>hero, display-xl</span></div><div class="sample" style="font-size: 68px; line-height: 72px; ">Thin margins</div></div>
+    <div class="row"><div class="meta"><b>53px</b><span>scale-5 · ×3.33</span><span>Spare half step: print titles</span></div><div class="sample" style="font-size: 53px; line-height: 58px; ">Thin margins.</div></div>
+    <div class="row"><div class="meta"><b>42px</b><span>scale-4 · ×2.62</span><span>h1, display, figure-xl</span></div><div class="sample" style="font-size: 42px; line-height: 48px; ">Busy bays, thin margins.</div></div>
+    <div class="row"><div class="meta"><b>33px</b><span>scale-3 · ×2.06</span><span>Spare half step: print titles</span></div><div class="sample" style="font-size: 33px; line-height: 38px; ">Busy bays, thin margins.</div></div>
+    <div class="row"><div class="meta"><b>26px</b><span>scale-2 · ×1.618</span><span>h2</span></div><div class="sample" style="font-size: 26px; line-height: 32px; ">Find the money leaking out of your shop.</div></div>
+    <div class="row"><div class="meta"><b>20px</b><span>scale-1 · ×1.272</span><span>h3, lead</span></div><div class="sample" style="font-size: 20px; line-height: 26px; ">Find the money leaking out of your shop.</div></div>
+    <div class="row"><div class="meta"><b>16px</b><span>scale-0 · Base</span><span>body, label, figure</span></div><div class="sample" style="font-size: 16px; line-height: 26px; font-weight: 400;">We audit parts, labor and overhead in four weeks, fix it with you.</div></div>
+    <div class="row"><div class="meta"><b>13px</b><span>scale-n1 · ÷1.272</span><span>body-sm, caption</span></div><div class="sample" style="font-size: 13px; line-height: 20px; font-weight: 400;">We audit parts, labor and overhead in four weeks, fix it with you, and get paid from the savings.</div></div>
+    <div class="row"><div class="meta"><b>10px</b><span>scale-n2 · ÷1.618</span><span>eyebrow only</span></div><div class="sample" style="font-size: 10px; line-height: 16px; font-family: var(--font-display); letter-spacing: 0.12em; font-weight: 400;">COST AUDITS FOR INDEPENDENT AUTO SHOPS</div></div>
+  <div class="foot">Large formats only (social posts, posters) continue the same steps: <code>86</code>, <code>140</code>, <code>178</code>, <code>226</code>, <code>288px</code>.</div>
+</div>
+</body></html>

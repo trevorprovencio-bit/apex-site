@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Cover</title><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<style>
+  html, body { margin: 0; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; background: var(--bg); }
+  .cover svg { position: absolute; inset: 0; }
+  .slab { fill: var(--ink); }
+  .yellow { fill: var(--apex-yellow); }
+  .red { fill: var(--apex-red); }
+  .slate { fill: var(--apex-slate); }
+  .blk { rx: var(--radius-md); }
+  .cut { fill: none; stroke: var(--bg); }
+  .words { position: absolute; left: 32px; bottom: 32px; width: 440px; }
+  .name { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 110px; line-height: 0.95; letter-spacing: 0.02em; text-transform: none; color: var(--ink); }
+  .tag { margin: 16px 0 0; font-family: var(--font-sans); font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+</style></head>
+<body>
+<div class="cover">
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <rect class="yellow blk" x="480" y="0" width="128" height="96"/>
+    <rect class="slate blk" x="480" y="96" width="64" height="192"/>
+    <rect class="red blk" x="544" y="96" width="64" height="128"/>
+    <rect class="slab" x="608" y="0" width="352" height="288"/>
+    <path class="cut" stroke-width="16" d="M 696 288 A 264 264 0 0 1 960 24"/>
+    <path class="cut" stroke-width="12" d="M 744 288 A 216 216 0 0 1 960 72"/>
+    <path class="cut" stroke-width="8" d="M 792 288 A 168 168 0 0 1 960 120"/>
+  </svg>
+  <div class="words">
+    <p class="name">Apex</p>
+    <p class="tag">Shop Management Solutions. Cost audits for independent auto shops.</p>
+  </div>
+</div>
+</body></html>

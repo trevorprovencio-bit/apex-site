@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apex Shop Numbers</title>
+<meta name="claude:search" content="Auto repair shop dashboard that reads a CSV report exported from Mitchell 1. Drop in an Invoice Summary file to see sales, gross profit, parts margin, effective labor rate, discounts, and results by service advisor and technician. Lists the invoices that fell short of target. A parts list with cost and sold price shows which parts are priced under target or sold below cost. The file is read in the browser and is not saved.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Michroma&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body><div class="apx-shell">
+<header class="apx-topbar"><div class="apx-topbar__brand">Apex</div><nav class="apx-tabs" id="tabs" aria-label="Sections"></nav><div class="apx-topbar__meta" id="meta"></div><button class="apx-btn apx-btn--secondary apx-btn--sm" id="new" hidden>New file</button></header>
+<main class="apx-shell__body">
+<div class="apx-alert apx-alert--fix" id="err" role="alert" hidden><span class="apx-alert__tag">Fix</span><span id="errtext"></span></div>
+<section id="start" class="start"><div><h1>See what each invoice really made</h1><p class="apx-lead">Drop in a report from Mitchell 1. You get gross profit, parts margin, labor rate and the invoices that fell short.</p>
+<div id="drop"><b>Drop your CSV file here</b><button class="apx-btn apx-btn--primary" id="pick">Choose a file</button><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv" aria-label="CSV file" hidden></div>
+<p class="apx-muted small">The file is read in your browser. It is not uploaded or saved, so you pick it again next time.</p>
+<p style="margin-top:16px"><button class="linkbtn" id="sample">Try it with sample data</button></p></div>
+<aside class="how"><h2>Getting the file</h2><ol><li>In Mitchell 1, open Reports and run <b>Invoice Summary</b> for the dates you want.</li><li>Export it as a spreadsheet.</li><li>If it saves as Excel, open it and choose Save As, CSV.</li></ol>
+<p class="apx-muted small">Best columns to have: invoice number and date, parts, labor and sublet totals, their costs, and labor hours.</p><p class="apx-muted small">Report names differ between Manager SE and Manager Enterprise Pro. If yours has other column names, you can match them after you open the file. The Followup export is a customer list and has no sales figures.</p><h2 style="margin-top:24px">Parts, if you have them</h2><p class="apx-muted small">A second file with one row per part shows which parts are priced too low. It needs the part, quantity, what you paid and what you sold it for. Drop it here or add it later on the Parts page.</p></aside></section>
+<section id="map" hidden></section><section id="dash" hidden></section></main></div>
+<script src="m1.js"></script>
+<script src="sample-data.js"></script>
+<script src="app.js"></script></body></html>

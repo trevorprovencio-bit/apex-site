@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Design system | Apex</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Michroma&display=swap">
+<style>
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:28px 24px;align-items:start}
+.ink{display:flex;flex-wrap:wrap;gap:16px 24px;margin:0;padding:0;list-style:none}
+.ink i{display:block;width:120px;height:64px;border:1px solid #d8d9e0;border-radius:8px;margin-bottom:6px}.ink b{display:block;font-weight:600}
+.rules{background:#fff;border:1px solid #d8d9e0;border-radius:8px;padding:8px clamp(16px,4vw,40px) 24px;overflow-wrap:anywhere}
+.rules>*{max-width:75ch}.rules table{border-collapse:collapse}.rules td,.rules th{text-align:left;padding:6px 16px 6px 0;border-bottom:1px solid #d8d9e0}
+
+body{margin:0;background:#f3f3f6;color:#0a0a0b;font:16px/1.6 Barlow,"Helvetica Neue",Arial,sans-serif}
+.bar{background:#000;color:#fff;display:flex;align-items:center;gap:16px;padding:12px clamp(16px,4vw,40px)}
+.bar b{font:400 20px/1 Michroma,"Arial Black",sans-serif;text-transform:uppercase;margin-right:auto}
+.bar a{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px}
+.page{max-width:1240px;margin:auto;padding:40px clamp(16px,4vw,40px) 72px}
+.page>h1{margin:0 0 28px;font-size:42px;line-height:1.15;font-weight:600;letter-spacing:0}
+.page>h2{margin:48px 0 16px;font-size:26px;line-height:1.3;font-weight:600;letter-spacing:0}
+.fit{position:relative;overflow:hidden;background:#fff;border:1px solid #d8d9e0;border-radius:8px}
+.fit>*{position:absolute;left:0;top:0;transform-origin:0 0;border:0}
+figure{margin:0;min-width:0}figcaption{margin-top:8px;color:#565a6b}figcaption a{color:inherit}
+</style>
+</head>
+<body>
+<div class="bar"><b>Apex</b><a href="../">All pieces</a></div>
+<main class="page"><h1>Design system</h1>
+<ul class="ink"><li><i style="background:#000000"></i><b>apex-carbon</b> #000000</li><li><i style="background:#ffffff"></i><b>on-carbon</b> #ffffff</li><li><i style="background:#b8bac6"></i><b>on-carbon-muted</b> #b8bac6</li><li><i style="background:#e14d45"></i><b>apex-red</b> #e14d45</li><li><i style="background:#e5cd21"></i><b>apex-yellow</b> #e5cd21</li><li><i style="background:#7a7e92"></i><b>apex-slate</b> #7a7e92</li><li><i style="background:#0a0a0b"></i><b>on-accent</b> #0a0a0b</li></ul><h2>Cover</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="288" style="aspect-ratio:900/288"><iframe src="parts/Cover.html" title="Cover" width="900" height="288" loading="lazy"></iframe></div><figcaption>Cover</figcaption></figure></div><h2>Foundations</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="320" style="aspect-ratio:900/320"><iframe src="parts/Curves.html" title="Curves" width="900" height="320" loading="lazy"></iframe></div><figcaption>Curves</figcaption></figure><figure><div class="fit" data-w="900" data-h="640" style="aspect-ratio:900/640"><iframe src="parts/Icon.html" title="Icon" width="900" height="640" loading="lazy"></iframe></div><figcaption>Icon</figcaption></figure><figure><div class="fit" data-w="900" data-h="612" style="aspect-ratio:900/612"><iframe src="parts/LogoGrid.html" title="Logo grid" width="900" height="612" loading="lazy"></iframe></div><figcaption>Logo grid</figcaption></figure><figure><div class="fit" data-w="960" data-h="1250" style="aspect-ratio:960/1250"><iframe src="parts/TypeScale.html" title="Type scale" width="960" height="1250" loading="lazy"></iframe></div><figcaption>Type scale</figcaption></figure></div><h2>Actions</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="152" style="aspect-ratio:900/152"><iframe src="parts/Button.html" title="Button" width="900" height="152" loading="lazy"></iframe></div><figcaption>Button</figcaption></figure></div><h2>Status</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="72" style="aspect-ratio:900/72"><iframe src="parts/StatusBadge.html" title="Status badge" width="900" height="72" loading="lazy"></iframe></div><figcaption>Status badge</figcaption></figure></div><h2>Data</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="208" style="aspect-ratio:900/208"><iframe src="parts/ActionCard.html" title="Action card" width="900" height="208" loading="lazy"></iframe></div><figcaption>Action card</figcaption></figure><figure><div class="fit" data-w="900" data-h="300" style="aspect-ratio:900/300"><iframe src="parts/ScorecardTable.html" title="Scorecard table" width="900" height="300" loading="lazy"></iframe></div><figcaption>Scorecard table</figcaption></figure><figure><div class="fit" data-w="900" data-h="200" style="aspect-ratio:900/200"><iframe src="parts/StatTile.html" title="Stat tile" width="900" height="200" loading="lazy"></iframe></div><figcaption>Stat tile</figcaption></figure></div><h2>Feedback</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="216" style="aspect-ratio:900/216"><iframe src="parts/Alert.html" title="Alert" width="900" height="216" loading="lazy"></iframe></div><figcaption>Alert</figcaption></figure></div><h2>Forms</h2><div class="parts"><figure><div class="fit" data-w="900" data-h="260" style="aspect-ratio:900/260"><iframe src="parts/Checklist.html" title="Checklist" width="900" height="260" loading="lazy"></iframe></div><figcaption>Checklist</figcaption></figure><figure><div class="fit" data-w="900" data-h="128" style="aspect-ratio:900/128"><iframe src="parts/Input.html" title="Input" width="900" height="128" loading="lazy"></iframe></div><figcaption>Input</figcaption></figure><figure><div class="fit" data-w="900" data-h="480" style="aspect-ratio:900/480"><iframe src="parts/StepList.html" title="Step list" width="900" height="480" loading="lazy"></iframe></div><figcaption>Step list</figcaption></figure></div><h2>Layouts</h2><div class="parts"><figure><div class="fit" data-w="1280" data-h="800" style="aspect-ratio:1280/800"><iframe src="parts/ActionItems.html" title="Action items" width="1280" height="800" loading="lazy"></iframe></div><figcaption>Action items</figcaption></figure><figure><div class="fit" data-w="1200" data-h="620" style="aspect-ratio:1200/620"><iframe src="parts/AppShell.html" title="App shell" width="1200" height="620" loading="lazy"></iframe></div><figcaption>App shell</figcaption></figure><figure><div class="fit" data-w="1024" data-h="768" style="aspect-ratio:1024/768"><iframe src="parts/AuditStep.html" title="Audit step" width="1024" height="768" loading="lazy"></iframe></div><figcaption>Audit step</figcaption></figure><figure><div class="fit" data-w="1200" data-h="520" style="aspect-ratio:1200/520"><iframe src="parts/FeatureGrid.html" title="Feature grid" width="1200" height="520" loading="lazy"></iframe></div><figcaption>Feature grid</figcaption></figure><figure><div class="fit" data-w="1200" data-h="520" style="aspect-ratio:1200/520"><iframe src="parts/HeroCover.html" title="Hero cover" width="1200" height="520" loading="lazy"></iframe></div><figcaption>Hero cover</figcaption></figure><figure><div class="fit" data-w="1200" data-h="560" style="aspect-ratio:1200/560"><iframe src="parts/HeroSplit.html" title="Hero split" width="1200" height="560" loading="lazy"></iframe></div><figcaption>Hero split</figcaption></figure><figure><div class="fit" data-w="1280" data-h="800" style="aspect-ratio:1280/800"><iframe src="parts/LiveJobs.html" title="Live jobs" width="1280" height="800" loading="lazy"></iframe></div><figcaption>Live jobs</figcaption></figure><figure><div class="fit" data-w="1200" data-h="560" style="aspect-ratio:1200/560"><iframe src="parts/SplitMedia.html" title="Split media" width="1200" height="560" loading="lazy"></iframe></div><figcaption>Split media</figcaption></figure><figure><div class="fit" data-w="1200" data-h="400" style="aspect-ratio:1200/400"><iframe src="parts/StatBand.html" title="Stat band" width="1200" height="400" loading="lazy"></iframe></div><figcaption>Stat band</figcaption></figure><figure><div class="fit" data-w="1200" data-h="520" style="aspect-ratio:1200/520"><iframe src="parts/Steps.html" title="Steps" width="1200" height="520" loading="lazy"></iframe></div><figcaption>Steps</figcaption></figure></div><h2>Print</h2><div class="parts"><figure><div class="fit" data-w="760" data-h="250" style="aspect-ratio:760/250"><iframe src="parts/PrintBusinessCard.html" title="Print business card" width="760" height="250" loading="lazy"></iframe></div><figcaption>Print business card</figcaption></figure><figure><div class="fit" data-w="870" data-h="1110" style="aspect-ratio:870/1110"><iframe src="parts/PrintFindingsReport.html" title="Print findings report" width="870" height="1110" loading="lazy"></iframe></div><figcaption>Print findings report</figcaption></figure><figure><div class="fit" data-w="870" data-h="1110" style="aspect-ratio:870/1110"><iframe src="parts/PrintOnePager.html" title="Print one pager" width="870" height="1110" loading="lazy"></iframe></div><figcaption>Print one pager</figcaption></figure><figure><div class="fit" data-w="870" data-h="1110" style="aspect-ratio:870/1110"><iframe src="parts/PrintPhotoAd.html" title="Print photo ad" width="870" height="1110" loading="lazy"></iframe></div><figcaption>Print photo ad</figcaption></figure><figure><div class="fit" data-w="870" data-h="1110" style="aspect-ratio:870/1110"><iframe src="parts/PrintSavingsStatement.html" title="Print savings statement" width="870" height="1110" loading="lazy"></iframe></div><figcaption>Print savings statement</figcaption></figure></div><h2>Brand rules</h2><div class="rules"><p>Apex Shop Management Solutions audits the costs of independent auto
+repair shops: parts, labor and overhead. A consultant walks the shop
+with an iPad app, the owner gets a dashboard that proves the savings,
+and Apex is paid from what it finds. Write the short name as
+<strong>Apex</strong>; use the full name once per document, in the logo
+or the footer.</p>
+<p>Build every screen, document and deck from the tokens, type styles
+and components here. The owner reading it is busy and skeptical: show
+the number, show the proof, say what to do next.</p>
+<h2 id="voice">Voice</h2>
+<ul>
+<li>Write owner to owner, in plain shop language. "Hours paid, not
+billed." "Three places shops leak cash." No consultant jargon, no
+"solutions" in body copy, no exclamation marks, no emoji.</li>
+<li>Lead with the dollar figure, then the reason. "$410 a month ·
+flat-rate plan, $49 monthly fee, PCI fee."</li>
+<li>Address the owner as "you" and "your shop". Apex is "we".</li>
+<li>Sentence case everywhere in <code>sans</code> text: titles, buttons,
+labels. Uppercase belongs only to the <code>display</code> family, which
+is set uppercase by its styles.</li>
+<li>Mark every unproven number "(est.)" or "est." and name the source of
+every proven one: "card statement", "vendor invoices", "from Shopmonkey,
+2 min ago".</li>
+<li>Write money with a dollar sign and commas, cents only on invoices:
+<code>$1,640 a month</code> in sentences, <code>$1,640/mo</code> in
+cards and tables. Write ranges with "to": "50 to 59%".</li>
+<li>Status has three words and only three per scale. Audit lines:
+<strong>OK</strong>, <strong>Watch</strong>, <strong>Fix</strong>.
+Scorecard measures: <strong>On target</strong>, <strong>Watch</strong>,
+<strong>Off target</strong>. Savings are <strong>Verified</strong> only
+when a statement, invoice or live job proves them.</li>
+<li>Say what Apex is not: "A layer on top, not a replacement." "Keep the
+system you already pay for."</li>
+</ul>
+<h2 id="color">Color</h2>
+<p>The mark is a black A with three racing lines. The system keeps that
+ratio: mostly black and white, with red, yellow and slate as thin,
+deliberate lines.</p>
+<ul>
+<li>Set pages on <code>bg</code>, cards and tiles on
+<code>surface-raised</code>, table heads and the app shell on
+<code>bg-subtle</code>.</li>
+<li>Set all reading text in <code>ink</code>; labels, benchmarks and
+source lines in <code>ink-muted</code>.</li>
+<li>Use <code>primary</code> with <code>on-primary</code> for the main
+action. Use <code>accent</code> with <code>on-accent</code> for the one
+action that completes a job, such as Finish audit. One accent button per
+screen.</li>
+<li><code>apex-red</code>, <code>apex-yellow</code> and
+<code>apex-slate</code> are the mark's exact colors. Use them as fills,
+chart marks and lines 3px or thicker. Never set text in them on
+<code>bg</code>; <code>apex-yellow</code> on white is 1.6:1 and
+<code>apex-red</code> is 3.9:1.</li>
+<li>Red means money leaking. Use <code>fix</code> on <code>fix-bg</code>
+for Fix and Off target, <code>watch</code> on <code>watch-bg</code> for
+Watch, <code>ok</code> on <code>ok-bg</code> for OK, On target and
+Verified. <code>ok</code> is a blue teal on purpose, so it is never told
+from <code>fix</code> by red against green alone.</li>
+<li>Never show status by color alone. Use StatusBadge, which pairs each
+color with a shape and a word.</li>
+<li>Separate surfaces with a <code>line</code> border. Give inputs and
+other controls a <code>line-strong</code> border.</li>
+<li>Dark theme: the same tokens. Place the logo only on a white plate
+(see Logo).</li>
+</ul>
+<h2 id="type">Type</h2>
+<p>Three families, each with one job, on one scale.</p>
+<ul>
+<li><code>display</code> (Michroma) echoes the wide, squared wordmark.
+Use <code>display-xl</code> and <code>display</code> for a hero line or
+a part title, and <code>eyebrow</code> for the small label above a title
+or figure and for table column heads. Always uppercase, never for
+sentences.</li>
+<li><code>sans</code> (Barlow) carries everything people read:
+<code>hero</code> and <code>lead</code> on landing pages, then
+<code>h1</code>, <code>h2</code>, <code>h3</code>, <code>body</code>,
+<code>body-sm</code>, <code>label</code>, <code>caption</code>.</li>
+<li><code>mono</code> (IBM Plex Mono) is for figures:
+<code>figure-xl</code> for the one number on a stat tile,
+<code>figure</code> for money, percentages and repair order numbers in
+tables. Right-align figure columns so the decimals line up.</li>
+</ul>
+<p>The scale is the golden ratio. From a 16px base, each whole step
+multiplies by 1.618 and each half step by 1.272, rounded to whole
+pixels: 10, 13, 16, 20, 26, 33, 42, 53, 68, 110. The steps are the
+<code>scale-*</code> tokens.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Size</th>
+<th>Styles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>scale-n2</code></td>
+<td>10px</td>
+<td><code>eyebrow</code></td>
+</tr>
+<tr class="even">
+<td><code>scale-n1</code></td>
+<td>13px</td>
+<td><code>body-sm</code>, <code>caption</code></td>
+</tr>
+<tr class="odd">
+<td><code>scale-0</code></td>
+<td>16px</td>
+<td><code>body</code>, <code>label</code>, <code>figure</code></td>
+</tr>
+<tr class="even">
+<td><code>scale-1</code></td>
+<td>20px</td>
+<td><code>h3</code>, <code>lead</code></td>
+</tr>
+<tr class="odd">
+<td><code>scale-2</code></td>
+<td>26px</td>
+<td><code>h2</code></td>
+</tr>
+<tr class="even">
+<td><code>scale-4</code></td>
+<td>42px</td>
+<td><code>h1</code>, <code>display</code>, <code>figure-xl</code></td>
+</tr>
+<tr class="odd">
+<td><code>scale-6</code></td>
+<td>68px</td>
+<td><code>hero</code>, <code>display-xl</code></td>
+</tr>
+<tr class="even">
+<td><code>scale-8</code></td>
+<td>110px</td>
+<td>cover name, poster numerals</td>
+</tr>
+</tbody>
+</table>
+<p>Large formats (social posts at 1080px, posters) continue the same
+steps: 86, 140, 178, 226, 288px (<code>scale-7</code>,
+<code>scale-9</code> to <code>scale-12</code>). Do not use them in
+product screens or Letter documents.</p>
+<ul>
+<li><strong>TypeScale</strong> is the specimen sheet: every step at its
+real size.</li>
+<li>Set type only at a step. <code>scale-3</code> (33px) and
+<code>scale-5</code> (53px) are spare half steps for print titles and
+tight columns.</li>
+<li>Body line height is 26px, 16 × 1.618. Headings run tighter, about
+1.1 to 1.3.</li>
+<li>Skip a step between neighbors that must contrast: a
+<code>body</code> paragraph under an <code>h2</code>, not under an
+<code>h3</code>.</li>
+<li>10px is for uppercase <code>eyebrow</code> labels only. Nothing a
+person reads as a sentence goes below 13px.</li>
+</ul>
+<p>All three families load from Google Fonts.
+<code>components/bundle.css</code> imports them; a page that does not
+load that stylesheet must load the fonts itself.</p>
+<h2 id="layout-and-shape">Layout and shape</h2>
+<ul>
+<li>Space with the scale only: <code>space-1</code> to
+<code>space-16</code>. Cards pad <code>space-4</code>, tiles pad
+<code>space-6</code>, page gutters and section gaps are
+<code>space-8</code>.</li>
+<li>Corners are tight, like the mark: <code>radius-sm</code> for badges,
+<code>radius-md</code> for buttons and inputs, <code>radius-lg</code>
+for cards and tiles. Nothing rounder; no pills.</li>
+<li>Cards at rest have a <code>line</code> border and no shadow.
+<code>shadow-raised</code> is for menus, dialogs and a card being
+dragged.</li>
+<li>Focus is a 2px solid <code>focus</code> ring with a 2px offset, on
+every interactive element.</li>
+<li>Racing lines are the one decorative motif: lines in
+<code>apex-red</code>, <code>apex-yellow</code> and
+<code>apex-slate</code>, 3px or thicker, at most three on a surface.
+<code>apx-lines</code> is the ready-made mark that opens a section. No
+gradients, no checkered flags.</li>
+<li>Pages are built from the layouts below inside an
+<code>apx-container</code> (1200px wide at most, <code>space-8</code>
+gutters), with <code>apx-section</code> bands <code>space-16</code>
+apart. Alternate <code>bg</code>, <code>bg-subtle</code> and one or two
+<code>apex-carbon</code> bands; text on carbon is <code>on-carbon</code>
+and <code>on-carbon-muted</code>.</li>
+</ul>
+<h2 id="photography">Photography</h2>
+<ul>
+<li>The photos in <code>assets/Photos/</code> are Unsplash stock,
+placeholders until there are photos of real client shops. Read that
+folder's README before choosing one; two show other companies'
+brands.</li>
+<li>Show photos black and white with <code>apx-photo</code>, cropped by
+an <code>apx-media</code> box with <code>radius-lg</code> corners. Color
+is for a real client's shop only.</li>
+<li>Show working shops: tools, bays, hands on engines. No showroom cars,
+no staged handshakes, no people smiling at the camera.</li>
+<li>Text sits beside a photo, not on it. The one exception is HeroCover,
+which puts a 72% black scrim between them.</li>
+</ul>
+<h2 id="logo">Logo</h2>
+<ul>
+<li>The only logo file is
+<code>assets/Logos/apex-logo-primary.webp</code>: the full lockup on a
+white ground. Use it as it is. Never redraw, recolor, crop or re-set the
+mark or the wordmark.</li>
+<li>Place it only on white (<code>#ffffff</code>). On any other ground,
+including the dark theme, put it on a white plate with
+<code>radius-lg</code> corners and at least <code>space-6</code> of
+padding.</li>
+<li>Clear space is <code>1x</code> on every side of the artwork, where
+<code>x</code> is the height of the letters in APEX (12% of the file's
+height). The file already holds that much white on the left, right and
+bottom; add 4% of its shown height above it. <strong>LogoGrid</strong>
+draws the grid.</li>
+<li>Never show it narrower than 144px on screen or 1.5in in print; the
+tagline stops reading below that.</li>
+<li>In layouts, ads, social posts and print pieces the name is set in
+type, not shown as the logo image: "Apex" in <code>display</code>,
+uppercase, in <code>ink</code> (<code>apx-wordmark</code>), with "Shop
+Management Solutions" in the footer or beside it. Keep the logo file for
+places that show the mark on its own. Do not cut the A out of the
+file.</li>
+</ul>
+<h2 id="curves">Curves</h2>
+<ul>
+<li><strong>Curves</strong> is the large motif: three tapered arcs in
+<code>apex-slate</code>, <code>apex-yellow</code> and
+<code>apex-red</code> that circle one centre and overlap into a tilted
+ring, after the loop of lines in the logo. It is drawn for the system,
+never cut from the logo file.</li>
+<li>Pin it to a corner and let a quarter to a third of it run off the
+edge: top right on light grounds, flipped at bottom left on
+<code>apex-carbon</code>. One per layout, 30% to 75% of its width.</li>
+<li>Keep text, photos and the logo off the lines, and never set it
+beside the logo. Never on a photo or on <code>accent</code> yellow.</li>
+<li>Small sizes use the straight three-bar <code>apx-lines</code>
+instead; do not use both in one view except on a cover or specimen
+sheet.</li>
+</ul>
+<h2 id="iconography">Iconography</h2>
+<ul>
+<li>The icon set is Lucide 0.469.0 (ISC license): 24px grid, 2px
+outline, round caps. 50 icons are in <code>assets/Icons/</code>; take
+any others from the same version, never from a second set.</li>
+<li>Use the Icon component: inline SVG with the class
+<code>apx-icon</code>, so the icon takes the color of its text token.
+20px by default, 16px in dense rows, 24px at most.</li>
+<li>Pair an icon with a label. Icon-only is for a few universal actions
+(settings, close, search) and needs an <code>aria-label</code>.</li>
+<li>Use <code>wrench</code> for labor, <code>package</code> for parts,
+<code>building-2</code> for overhead, <code>credit-card</code> for card
+fees, <code>receipt</code> for repair orders and invoices,
+<code>gauge</code> for the scorecard, <code>list-checks</code> for
+action items, <code>folder</code> for the file vault,
+<code>camera</code> for audit photos.</li>
+<li>Status keeps its own shapes: the StatusBadge disc, triangle, diamond
+and dash. Do not swap them for icons. No emoji.</li>
+</ul>
+<h2 id="components">Components</h2>
+<p>All components are plain HTML with classes from
+<code>components/bundle.css</code> (prefix <code>apx-</code>); there is
+no script bundle. Read a component's README before using it.</p>
+<ul>
+<li><strong>Icon</strong>: a Lucide glyph that takes the text
+color.</li>
+<li><strong>Button</strong>: actions. Primary, accent, secondary,
+ghost.</li>
+<li><strong>Input</strong>: text and figure fields with label, help and
+error.</li>
+<li><strong>StatusBadge</strong>: OK, Watch, Fix and neutral states as
+shape plus word.</li>
+<li><strong>StatTile</strong>: one headline number with its label and
+context.</li>
+<li><strong>ActionCard</strong>: one finding as a to-do with owner, date
+and saving.</li>
+<li><strong>ScorecardTable</strong>: measures against benchmarks, with
+status.</li>
+<li><strong>Alert</strong>: an inline message tied to a status.</li>
+<li><strong>StepList</strong>: the numbered steps of the audit, with
+done and current states.</li>
+<li><strong>Checklist</strong>: the required items inside one audit
+step.</li>
+</ul>
+<h2 id="layouts">Layouts</h2>
+<p>Seven page layouts, each a section you can stack, and three app
+screens. Read a layout's README before using it.</p>
+<ul>
+<li><strong>HeroSplit</strong>: headline beside a photo. The default
+page opener.</li>
+<li><strong>HeroCover</strong>: headline over a scrimmed photo. One per
+page.</li>
+<li><strong>FeatureGrid</strong>: two to four parallel ideas as
+cards.</li>
+<li><strong>SplitMedia</strong>: one argument beside one photo,
+alternating sides.</li>
+<li><strong>StatBand</strong>: big numbers on a black band.</li>
+<li><strong>Steps</strong>: a numbered process.</li>
+<li><strong>AppShell</strong>: the dashboard and audit app frame.</li>
+<li><strong>LiveJobs</strong>: the dashboard screen for today's repair
+orders.</li>
+<li><strong>ActionItems</strong>: open items beside verified
+savings.</li>
+<li><strong>AuditStep</strong>: one step of the iPad audit app.</li>
+</ul>
+<p>A landing page runs HeroSplit, StatBand, FeatureGrid, Steps,
+SplitMedia, StatBand (the offer), then a closing call to action.</p>
+<h2 id="print">Print</h2>
+<p>Four print layouts. Sheets are US Letter (<code>apx-sheet</code>,
+0.55in margins); the card is 3.5 × 2in (<code>apx-bizcard</code>).</p>
+<ul>
+<li><strong>PrintOnePager</strong>: the one-page pitch to leave
+behind.</li>
+<li><strong>PrintFindingsReport</strong>: the top five fixes, signed by
+the owner.</li>
+<li><strong>PrintSavingsStatement</strong>: the monthly proof of savings
+and the amount due.</li>
+<li><strong>PrintBusinessCard</strong>: name in type on the front,
+contact back.</li>
+<li><strong>PrintPhotoAd</strong>: a full-page photo ad with one
+headline and one call to action.</li>
+</ul>
+<p>Print rules:</p>
+<ul>
+<li>White paper, <code>ink</code> text. Print is always the light theme:
+put <code>data-theme="light"</code> on the sheet.</li>
+<li>No black bands and no HeroCover in print. Structure a sheet with
+<code>line-strong</code> rules and the <code>apx-lines</code> mark; the
+only filled block is one <code>apex-yellow</code> bar
+(<code>apx-sheet__total</code>) for the amount due or the call to
+action.</li>
+<li>Body text 13px (about 10pt) or larger; footers and table heads may
+go to 10px.</li>
+<li>Photos print black and white, run to the paper's edge and never
+carry text. Use full-size originals: the system's 1600px copies are too
+small for a full page.</li>
+<li>"Apex" sits top-left as <code>apx-wordmark</code> (26px
+<code>display</code>), with the document's name and date top-right. The
+full company name goes in the footer.</li>
+<li>Every figure names its proof or says "est.". A document the owner
+acts on ends with a sign-off row.</li>
+<li>Colors are screen values. There are no CMYK or Pantone matches yet;
+ask the printer for a proof before a run.</li>
+</ul>
+</div>
+</main>
+<script>
+const fit = new ResizeObserver(es => es.forEach(({target: t}) => {
+  const k = t.clientWidth / t.dataset.w;
+  t.firstElementChild.style.transform = `scale(${k})`;
+  t.style.height = t.dataset.h * k + 'px';
+}));
+document.querySelectorAll('.fit').forEach(t => fit.observe(t));
+</script>
+</body>
+</html>

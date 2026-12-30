@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Curves</title><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<style>
+  .pv { padding: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); font-family: var(--font-sans); color: var(--ink); }
+  .tile { position: relative; height: 280px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--bg); }
+  .tile--carbon { background: var(--apex-carbon); border-color: var(--apex-carbon); color: var(--on-carbon); }
+  .tile .apx-curves { position: absolute; right: 4%; top: 6%; width: 54%; }
+  .tile--carbon .apx-curves { right: auto; top: auto; left: -14%; bottom: -30%; width: 74%; }
+  .txt { position: absolute; left: var(--space-6); bottom: var(--space-6); width: 38%; }
+  .tile--carbon .txt { left: auto; right: var(--space-6); bottom: auto; top: var(--space-6); width: 50%; }
+  .txt h3 { margin: 0 0 var(--space-1); font-size: 26px; line-height: 32px; font-weight: 600; }
+  .txt p { margin: 0; font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+  .tile--carbon .txt p { color: var(--on-carbon-muted); }
+</style></head>
+<body>
+<div class="pv">
+  <div class="tile">
+    <svg class="apx-curves" viewBox="0 0 480 400" aria-hidden="true">
+  <g transform="translate(240 200) rotate(-12) scale(1 0.8)">
+    <path class="apx-curves__slate" d="M -205 45.3 A 206 206 0 1 1 187.6 62.5 A 201.8 201.8 0 1 0 -205 45.3 Z"/>
+    <path class="apx-curves__yellow" d="M 79 171.1 A 186 186 0 1 1 -30.2 -175.3 A 182.8 182.8 0 1 0 79 171.1 Z"/>
+    <path class="apx-curves__red" d="M 79 -178.2 A 196 196 0 1 1 -148.6 118.4 A 191.5 191.5 0 1 0 79 -178.2 Z"/>
+  </g>
+</svg>
+    <div class="txt"><h3>Whole, on white</h3><p>Three arcs, one ring. Text stays outside it.</p></div>
+  </div>
+  <div class="tile tile--carbon">
+    <svg class="apx-curves apx-curves--flip" viewBox="0 0 480 400" aria-hidden="true">
+  <g transform="translate(240 200) rotate(-12) scale(1 0.8)">
+    <path class="apx-curves__slate" d="M -205 45.3 A 206 206 0 1 1 187.6 62.5 A 201.8 201.8 0 1 0 -205 45.3 Z"/>
+    <path class="apx-curves__yellow" d="M 79 171.1 A 186 186 0 1 1 -30.2 -175.3 A 182.8 182.8 0 1 0 79 171.1 Z"/>
+    <path class="apx-curves__red" d="M 79 -178.2 A 196 196 0 1 1 -148.6 118.4 A 191.5 191.5 0 1 0 79 -178.2 Z"/>
+  </g>
+</svg>
+    <div class="txt"><h3>Cropped, on carbon</h3><p>Flipped and run off the bottom left corner.</p></div>
+  </div>
+</div>
+</body></html>
